@@ -1,0 +1,14 @@
+! Invalid number of arguments for pg show subcommand (requires: 0, given: 1)
+
+Show details for a PostgreSQL database
+
+Usage:
+    ubi pg (location/pg-name | pg-id) show [options]
+
+Options:
+    -f, --fields=fields              show specific fields (comma separated)
+
+Allowed Option Values:
+    Fields: id name state location vm-size storage-size-gib version ha-type
+            flavor connection-string primary earliest-restore-time
+            firewall-rules metric-destinations ca-certificates
